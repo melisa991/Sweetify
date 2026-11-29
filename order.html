@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <title>Sweetify - Orders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Produktet</a>
+      <a href="order.html">Orders</a>
+      <a href="about.html">About us</a>
+      <a href="login.html">Log in</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+ <main>
+    <section id="order">
+      <h2>Orders - Sweetify</h2>
+      <p>Choose the cake or dessert, size, quantity, and pickup date.</p>
+
+      <form id="orderForm">
+        <fieldset>
+          <legend>Order Details</legend>
+
+          <p>
+            <label for="product">Product:</label><br>
+            <select id="product" name="product" required>
+              <option value="" disabled selected>-- Select a product --</option>
+              <option value="Chocolate Cake" data-price="25">Chocolate Cake (€25)</option>
+              <option value="Red Velvet" data-price="28">Red Velvet (€28)</option>
+              <option value="Strawberry Cheesecake" data-price="22">Strawberry Cheesecake (€22)</option>
+              <option value="Tiramisu" data-price="18">Tiramisu (€18)</option>
+            </select>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+</main>
+</body>
+</html>
