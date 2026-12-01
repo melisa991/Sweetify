@@ -50,3 +50,21 @@ header h1 {
     font-weight: bold;
     letter-spacing: 1px;
 }
+
+main{
+    padding: 30px;
+    min-height: 70vh;
+}
+
+h2{
+    color:var(--black);
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color:var(--black);
+    font-size: 22px;
+    margin-bottom: 15px;
+}
