@@ -68,3 +68,33 @@ h3 {
     font-size: 22px;
     margin-bottom: 15px;
 }
+#register {
+    background-color: var(--cream);
+    width: 550px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 5px solid var(--pink);
+}
+
+#register h2 {
+    color: var(--black);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#register > p {
+    
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+
+#register fieldset {
+    border: 1px solid var(--black);
+    padding: 40px;
+}
+
+#register legend {
+    color: var(--black);
+    font-weight: bold;
+}
