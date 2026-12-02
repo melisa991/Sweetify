@@ -142,3 +142,36 @@ h3 {
 #register button:hover {
     background-color: var(--white);
 }
+
+footer {
+    background-color: var(--pink);
+    color: var(--black);
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 767px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    main {
+        padding: 15px;
+    }
+    h2 {
+        font-size: 24px;
+    }
+    #register {
+        width: 100%;
+        padding:15px;
+    }
+    #register fieldset {
+        padding: 15px;
+    }
+}
