@@ -175,3 +175,19 @@ footer {
         padding: 15px;
     }
 }
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    header {
+        padding:15px;
+    
+    }
+    nav {
+        gap: 15px;
+    }
+    main {
+        padding: 20px;
+    }
+    #register {
+        max-width: 500px;
+    }
+}
