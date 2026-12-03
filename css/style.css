@@ -191,3 +191,67 @@ footer {
         max-width: 500px;
     }
 }
+
+/* Login */
+
+.login {
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: white;
+    width: 85%;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+/* Login ne anen e djathte */
+
+.login-left {
+    width: 50%;
+    background-color: #ffe4ec;
+    padding: 25px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-left h2 {
+    color: #d96c91;
+    text-align: center;
+}
+
+.login-left fieldset {
+    border: 1px solid pink;
+    padding: 20px;
+}
+
+.login-left input {
+    padding: 8px;
+    width: 90%;
+}
+
+.login-left button {
+    background-color: #e88eaa;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* Foto ne anen e majte */
+
+.login-right {
+    width: 50%;
+    background-color: #ffe4ec;
+    padding: 25px;
+    margin: 10px;
+    text-align: center;
+}
+
+.login-right img {
+    width: 300px;
+    height: 300px;
+}
+
+.login-right h1 {
+    color: #d96c91;
+}
