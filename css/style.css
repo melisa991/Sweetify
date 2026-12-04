@@ -581,3 +581,21 @@ body {
     max-width: 600px;
     margin: 0 auto;
 }
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.product-card {
+    background-color: var(--cream);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    flex: 1 1 250px;
+    max-width: 280px;
+}
