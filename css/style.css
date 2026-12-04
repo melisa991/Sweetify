@@ -556,3 +556,28 @@ body {
 .order button[type="submit"]:hover {
     background-color: #d97398;
 }
+
+.products {
+    background-color: var(--white);
+    text-align: center;
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 13px rgba(0, 0, 0, 0.08);
+}
+
+.products h2 {
+    font-size: 36px;
+    color: var(--black);
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.products p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--black);
+    max-width: 600px;
+    margin: 0 auto;
+}
