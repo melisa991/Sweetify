@@ -599,3 +599,16 @@ body {
     flex: 1 1 250px;
     max-width: 280px;
 }
+
+.product-card img{
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    color: var(--black);
+    font-size: 22px;
+    margin-top: 15px;
+}
