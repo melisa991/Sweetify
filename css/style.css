@@ -264,3 +264,97 @@ footer {
     margin: 0 auto;
 
 }
+body {
+    background: linear-gradient(to right, #f4b6ce, #fff0df);
+    font-family: Arial;
+}
+
+.login {
+    display: flex;
+    width: 1000px;
+    height: 520px;
+    margin: 60px auto;
+    background-color: #fff5e9;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.login-right {
+    width: 50%;
+    padding: 35px;
+    order: 2;
+}
+
+.login-right h2 {
+    text-align: center;
+    color: #9c365c;
+    font-size: 32px;
+}
+
+.login-right fieldset {
+    padding: 20px;
+    border: 1px solid #e5a5bd;
+    border-radius: 8px;
+}
+
+.login-right legend {
+    padding: 0 10px;
+    color: #9c365c;
+}
+
+.login-right input[type="email"],
+.login-right input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid pink;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.login-right button {
+    background-color: #e88bad;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+}
+
+.login-left {
+    width: 50%;
+    padding: 25px;
+    background-color: #f8d5df;
+    text-align: center;
+    order: 1;
+}
+
+.login-left img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.login-left h1 {
+    color: #9c365c;
+    font-size: 36px;
+}
+
+.login-left p {
+    color: #783b54;
+    
+}
+
+.login-right a {
+    color: #c04f7b;
+}
+ 
+.login-right p {
+    font-size: 22px;
+    text-align: center;
+}
+.login-right .register-text {
+    font-size: 14px;
+    text-align: left;
+    margin-top: 15px;
+}
