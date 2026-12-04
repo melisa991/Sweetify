@@ -489,3 +489,70 @@ body {
     text-align: left;
     margin-top: 14px;
 }
+.order {
+    width: 750px;
+    max-width: 95%;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff5e9;
+    border-radius: 15px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(120, 59, 84, 0.12);
+}
+
+.order h2 {
+    text-align: center;
+    color: #9c365c;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.order > p {
+    text-align: center;
+    color: #783b54;
+    margin-bottom: 20px;
+}
+
+.order fieldset {
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    border: 1px solid #e5a5bd;
+    border-radius: 8px;
+}
+
+.order legend {
+    padding: 0 10px;
+    color: #9c365c;
+    font-weight: bold;
+}
+
+.order input[type="text"],
+.order input[type="email"],
+.order input[type="tel"],
+.order input[type="number"],
+.order input[type="date"],
+.order select,
+.order textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1px solid #f2b8cc;
+    border-radius: 6px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.order button[type="submit"] {
+    background-color: #e88bad;
+    color: #ffffff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.order button[type="submit"]:hover {
+    background-color: #d97398;
+}
