@@ -641,3 +641,20 @@ body {
     max-width: 750px;
     margin: 0 auto 15px;
 }
+
+.contact {
+    background-color: var(--white);
+    text-align: center;
+    padding: 40px 30px;
+    max-width: 1000;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 13px rgba(0, 0, 0, 0.08);
+}
+
+.contacth2 {
+    font-size: 32px;
+    color: var(--black);
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
