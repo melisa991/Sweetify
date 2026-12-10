@@ -658,3 +658,20 @@ body {
     margin-bottom: 20px;
     letter-spacing: 1px;
 }
+
+.contact p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--black);
+    margin-bottom: 10px;
+}
+
+.contact:hover {
+    background-color: var(--pink);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.about:hover {
+    background-color: var(--pink);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
