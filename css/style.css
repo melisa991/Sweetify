@@ -297,7 +297,7 @@ body {
 }
 
 .login-left fieldset {
-    padding: 20px;
+    padding: 6px;
     border: 1px solid #e5a5bd;
     border-radius: 8px;
 }
@@ -315,6 +315,7 @@ body {
     border: 1px solid pink;
     border-radius: 6px;
     box-sizing: border-box;
+    
 }
 
 .login-left button {
@@ -355,8 +356,8 @@ body {
 }
  
 .login-left p {
-    font-size: 22px;
-    text-align: center;
+    font-size: 15px;
+    text-align: left;
 }
 .login-left .register-text {
     font-size: 14px;
@@ -494,6 +495,13 @@ body {
     text-align: left;
     margin-top: 14px;
 }
+.show-password {
+    width: auto;
+    margin: 3px;
+}
+
+.show-password{
+    font-size: 6px;
 .order {
     width: 750px;
     max-width: 95%;
