@@ -3,6 +3,7 @@
     --cream: #FFF3E4;
     --black: #252020;
     --white: #FFFFFF;
+    --dark-pink: #9c365c;
 }
 
 * {
@@ -216,7 +217,7 @@ footer {
 
 #home h2{
     font-size: 36px;
-    color: var(--black);
+    color: var(--dark-pink);
     margin-bottom: 25px;
     letter-spacing: 1px;
 }
@@ -569,7 +570,7 @@ body {
 
 .products h2 {
     font-size: 36px;
-    color: var(--black);
+    color: var(--dark-pink);
     margin-bottom: 25px;
     letter-spacing: 1px;
 }
@@ -613,8 +614,9 @@ body {
     margin-top: 15px;
 }
 
-.product-card:first-child img {
-    height:330px;
+.product-card a {
+    color: var(--black);
+    text-decoration: none;
 }
 
 .about {
@@ -629,7 +631,7 @@ body {
 
 .about h2{
     font-size: 36px;
-    color: var(--black);
+    color: var(--dark-pink);
     margin-bottom: 25px;
     letter-spacing: 1px;
 }
@@ -654,7 +656,7 @@ body {
 
 .contacth2 {
     font-size: 32px;
-    color: var(--black);
+    color: var(--dark-pink);
     margin-bottom: 20px;
     letter-spacing: 1px;
 }
@@ -675,3 +677,4 @@ body {
     background-color: var(--pink);
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
 }
+
