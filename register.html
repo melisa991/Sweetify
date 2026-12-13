@@ -42,14 +42,23 @@
                     <p>Email:</p>
                     <input type="email" placeholder="name@gmail.com" required>
                     <p>Password:</p>
-                    <input type="password" placeholder="Enter your password" required>
-
-                    <p>Date of Birth:</p>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                     <input type="checkbox" onclick="showPassword()">
+                     Show Password
+                    
+                     <p>Confirm Password:</p>
+                     <input type="password" id="confirmPassword" required>
+                     <input type="checkbox" onclick="showPassword()">
+                     Show Password
+                     
+                     <p>Date of Birth:</p>
                     <input type="date">
 
                     <p>Gender:</p>
-                    <input type="radio" name="gender"> Female
-                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender" id="female">
+                    <label for="female">Female</label>
+                    <input type="radio" name="gender" id="male">
+                    <label for="male">Male</label>
 
                     <p>City:</p>
                     <select>
