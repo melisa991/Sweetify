@@ -279,31 +279,31 @@ body {
     overflow: hidden;
 }
 
-.login-right {
+.login-left {
     width: 50%;
     padding: 22px;
-    order: 2;
+    order: 1;
 }
 
-.login-right h2 {
+.login-left h2 {
     text-align: center;
     color: #9c365c;
     font-size: 32px;
 }
 
-.login-right fieldset {
+.login-left fieldset {
     padding: 20px;
     border: 1px solid #e5a5bd;
     border-radius: 8px;
 }
 
-.login-right legend {
+.login-left legend {
     padding: 0 10px;
     color: #9c365c;
 }
 
-.login-right input[type="email"],
-.login-right input[type="password"] {
+.login-left input[type="email"],
+.login-left input[type="password"] {
     width: 100%;
     padding: 12px;
     margin: 8px 0;
@@ -312,7 +312,7 @@ body {
     box-sizing: border-box;
 }
 
-.login-right button {
+.login-left button {
     background-color: #e88bad;
     color: white;
     padding: 12px 30px;
@@ -320,40 +320,40 @@ body {
     border-radius: 6px;
 }
 
-.login-left {
+.login-right {
     width: 50%;
     padding: 25px;
     background-color: #f8d5df;
     text-align: center;
-    order: 1;
+    order: 2;
 }
 
-.login-left img {
+.login-right img {
     width: 100%;
     height: 330px;
     object-fit: cover;
     border-radius: 10px;
 }
 
-.login-left h1 {
+.login-right h1 {
     color: #9c365c;
     font-size: 36px;
 }
 
-.login-left p {
+.login-right p {
     color: #783b54;
     
 }
 
-.login-right a {
+.login-left a {
     color: #c04f7b;
 }
  
-.login-right p {
+.login-left p {
     font-size: 22px;
     text-align: center;
 }
-.login-right .register-text {
+.login-left .register-text {
     font-size: 14px;
     text-align: left;
     margin-top: 15px;
