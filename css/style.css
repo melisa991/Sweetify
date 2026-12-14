@@ -722,3 +722,48 @@ body {
     object-fit: cover;
     border-radius: 10px;
 }
+
+.slider {
+    background-color: var(--white);
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 30px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.slider h2 {
+    color: var(--dark-pink);
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.slider-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.slider-container img {
+    width: 400px;
+    max-width: 70%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.slider-container button {
+    background-color: var(--pink);
+    color: var(--black);
+    border: none;
+    padding: 12px 18px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.slider-caption {
+    font-size: 18px;
+}
