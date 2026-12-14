@@ -817,3 +817,42 @@ body {
         height: 200px;
     }
 }
+
+
+@media (max-width: 767px) {
+
+    /* Login */
+    .login {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        margin: 20px auto;
+    }
+
+    .login-left,
+    .login-right {
+        width: 100%;
+    }
+
+    .login-right img {
+        height: 250px;
+    }
+
+    /* Register */
+    .register {
+        width: 100%;
+        max-width: 100%;
+        flex-direction: column;
+        margin: 20px auto;
+    }
+
+    .register-left,
+    .register-right {
+        width: 100%;
+    }
+
+    .register-left img {
+        height: 250px;
+    }
+
+}
