@@ -27,7 +27,7 @@
     <h2>Login</h2>
     <p>Welcome to Sweetify!</p>
      
-            <form>
+            <form  onsubmit="return loginUser()">
                 <fieldset>
                     <legend>Personal Information</legend>
 
@@ -36,7 +36,7 @@
                    
                     <p>Password:</p>
                     <input type="password" id="password" placeholder="Enter your password" required>
-                    <input type="checkbox" onclick="showPassword()">
+                    <input type="checkbox" onclick="showPassword('password')">
                      Show Password
                     
                      <br><br>
@@ -45,8 +45,8 @@
 
                     <br><br>
 
-                    <button type="submit">Login</button>
-
+                     <button type="submit">Login</button> 
+                     <p id="loginMessage"></p>  
                     <p class="register-text">Don't have an account?
                      <a href="register.html">Register here</a>
                     </p>
@@ -68,6 +68,7 @@
   <footer>
     <p>&copy; 2026 Sweetify. All rights reserved.</p>
 </footer>
-
+<script src="js/register.js"></script>
+<script src="js/login.js"></script>
 </body>
 </html>
