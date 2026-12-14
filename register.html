@@ -29,7 +29,7 @@
             <h2>Register</h2>
             <p>Create your account on Sweetify!</p>
 
-            <form>
+            <form  onsubmit="return checkPassword()">
                 <fieldset>
                     <legend>Personal Information</legend>
 
@@ -44,12 +44,12 @@
                     
                     <p>Password:</p>
                     <input type="password" id="password" placeholder="Enter your password" required>
-                     <input type="checkbox" onclick="showPassword()">
+                     <input type="checkbox" onclick="showPassword('password')">
                      Show Password
                     
                      <p>Confirm Password:</p>
                      <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
-                     <input type="checkbox" onclick="showPassword()">
+                     <input type="checkbox" onclick="showPassword('confirmPassword')">
                      Show Password
                      
                      <p>Date of Birth:</p>
@@ -78,7 +78,7 @@
                     <br><br>
 
                     <button type="submit">Register</button>
-
+                    <p id="message"></p>
                     <p>Already have an account?
                         <a href="login.html">Login here</a>
                     </p>
@@ -97,7 +97,7 @@
     <footer>
         <p>&copy; 2026 Sweetify. All rights reserved.</p>
     </footer>
-
+<script src="js/register.js"></script>
 </body>
 
 </html>
